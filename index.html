@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Riverside — Student Rooms Near Campus</title>
+<meta name="description" content="Browse available student rooms — single, sharing, and bachelor flats — with photos, prices, and landlord details. No login needed to browse.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand"><span class="mark">RS</span>RiverSide</a>
+    <nav class="header-nav">
+      <a href="index.html" class="active">Rooms</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="#landlord">Landlord</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ INTRO ============ -->
+  <section class="intro">
+    <div class="intro-inner">
+      <div>
+        <p class="eyebrow">Student accommodation near campus</p>
+        <h1>Find a room that<br>fits your <span>budget.</span></h1>
+        <p class="lead">Browse available rooms near campus — no account needed to look around. Compare prices and room types, then book or schedule a visit when you're ready.</p>
+      </div>
+      <div class="intro-stats">
+        <div class="intro-stat"><span class="num">6</span><span class="label">Rooms listed</span></div>
+        <div class="intro-stat"><span class="num">3</span><span class="label">Room types</span></div>
+        <div class="intro-stat"><span class="num">1</span><span class="label">Landlord, on-site</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FILTER TABS ============ -->
+  <div class="filter-bar" id="rooms">
+    <span class="filter-label">Show:</span>
+    <button class="filter-tab active" data-filter="all">All rooms</button>
+    <button class="filter-tab" data-filter="single">Single</button>
+    <button class="filter-tab" data-filter="sharing">Sharing</button>
+    <button class="filter-tab" data-filter="bachelor">Bachelor</button>
+  </div>
+
+  <!-- ============ ROOM GRID ============ -->
+  <section class="room-section">
+    <div class="room-grid" id="roomGrid">
+
+      <!-- Room 1: Single A -->
+      <article class="room-card" data-category="single">
+        <div class="slideshow" data-room="single-a">
+          <span class="category-flag single">Single</span>
+          <div class="slide-track">
+            <img src="images/rooms/single-a-1.jpg" alt="Single Room A — bedroom view">
+            <img src="images/rooms/single-a-2.jpg" alt="Single Room A — study and window area">
+          </div>
+          <div class="slideshow-tap left" aria-label="Previous photo"></div>
+          <div class="slideshow-tap right" aria-label="Next photo"></div>
+          <div class="slide-progress">
+            <div class="bar done"><i></i></div>
+            <div class="bar"><i></i></div>
+          </div>
+        </div>
+        <div class="room-body">
+          <div class="room-body-top">
+            <h3>Single Room — Birch House</h3>
+            <div class="room-price">R2,800<span class="per">/ month</span></div>
+          </div>
+          <div class="room-meta">
+            <span>📍 0.8 km from campus</span>
+            <span>🛏️ 1 person</span>
+          </div>
+          <p class="desc">A quiet single room with its own desk and built-in wardrobe. Good natural light, close to the side gate entrance to campus.</p>
+          <div class="room-features">
+            <span>Private room</span>
+            <span>Shared bathroom</span>
+            <span>WiFi included</span>
+            <span>Study desk</span>
+          </div>
+          <div class="room-actions">
+            <button class="btn btn-primary" data-action="book" data-room="Single Room — Birch House">Book this room</button>
+            <button class="btn btn-ghost" data-action="visit" data-room="Single Room — Birch House">Schedule visit</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Room 2: Single B -->
+      <article class="room-card" data-category="single">
+        <div class="slideshow" data-room="single-b">
+          <span class="category-flag single">Single</span>
+          <div class="slide-track">
+            <img src="images/rooms/single-b-1.jpg" alt="Single Room B — bedroom view">
+            <img src="images/rooms/single-b-2.jpg" alt="Single Room B — study and window area">
+          </div>
+          <div class="slideshow-tap left" aria-label="Previous photo"></div>
+          <div class="slideshow-tap right" aria-label="Next photo"></div>
+          <div class="slide-progress">
+            <div class="bar done"><i></i></div>
+            <div class="bar"><i></i></div>
+          </div>
+        </div>
+        <div class="room-body">
+          <div class="room-body-top">
+            <h3>Single Room — Maple Court</h3>
+            <div class="room-price">R3,100<span class="per">/ month</span></div>
+          </div>
+          <div class="room-meta">
+            <span>📍 0.4 km from campus</span>
+            <span>🛏️ 1 person</span>
+          </div>
+          <p class="desc">Slightly larger single room with its own mini-fridge and a balcony shared between two rooms. Closest listing to the main campus gate.</p>
+          <div class="room-features">
+            <span>Private room</span>
+            <span>Own mini-fridge</span>
+            <span>WiFi included</span>
+            <span>Balcony access</span>
+          </div>
+          <div class="room-actions">
+            <button class="btn btn-primary" data-action="book" data-room="Single Room — Maple Court">Book this room</button>
+            <button class="btn btn-ghost" data-action="visit" data-room="Single Room — Maple Court">Schedule visit</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Room 3: Sharing A -->
+      <article class="room-card" data-category="sharing">
+        <div class="slideshow" data-room="sharing-a">
+          <span class="category-flag sharing">Sharing</span>
+          <div class="slide-track">
+            <img src="images/rooms/sharing-a-1.jpg" alt="Sharing Room A — bedroom view">
+            <img src="images/rooms/sharing-a-2.jpg" alt="Sharing Room A — study and window area">
+          </div>
+          <div class="slideshow-tap left" aria-label="Previous photo"></div>
+          <div class="slideshow-tap right" aria-label="Next photo"></div>
+          <div class="slide-progress">
+            <div class="bar done"><i></i></div>
+            <div class="bar"><i></i></div>
+          </div>
+        </div>
+        <div class="room-body">
+          <div class="room-body-top">
+            <h3>Sharing Room — Birch House</h3>
+            <div class="room-price">R1,950<span class="per">/ month</span></div>
+          </div>
+          <div class="room-meta">
+            <span>📍 0.8 km from campus</span>
+            <span>🛏️ 2 people</span>
+          </div>
+          <p class="desc">Twin-bed room split between two students, each with their own desk and wardrobe. Most budget-friendly option on the list.</p>
+          <div class="room-features">
+            <span>2-person room</span>
+            <span>Separate desks</span>
+            <span>WiFi included</span>
+            <span>Shared bathroom</span>
+          </div>
+          <div class="room-actions">
+            <button class="btn btn-primary" data-action="book" data-room="Sharing Room — Birch House">Book this room</button>
+            <button class="btn btn-ghost" data-action="visit" data-room="Sharing Room — Birch House">Schedule visit</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Room 4: Sharing B -->
+      <article class="room-card" data-category="sharing">
+        <div class="slideshow" data-room="sharing-b">
+          <span class="category-flag sharing">Sharing</span>
+          <div class="slide-track">
+            <img src="images/rooms/sharing-b-1.jpg" alt="Sharing Room B — bedroom view">
+            <img src="images/rooms/sharing-b-2.jpg" alt="Sharing Room B — study and window area">
+          </div>
+          <div class="slideshow-tap left" aria-label="Previous photo"></div>
+          <div class="slideshow-tap right" aria-label="Next photo"></div>
+          <div class="slide-progress">
+            <div class="bar done"><i></i></div>
+            <div class="bar"><i></i></div>
+          </div>
+        </div>
+        <div class="room-body">
+          <div class="room-body-top">
+            <h3>Sharing Room — Maple Court</h3>
+            <div class="room-price">R2,250<span class="per">/ month</span></div>
+          </div>
+          <div class="room-meta">
+            <span>📍 0.4 km from campus</span>
+            <span>🛏️ 2 people</span>
+          </div>
+          <p class="desc">Bigger shared room with a private en-suite bathroom, split between two students. Closest sharing option to campus.</p>
+          <div class="room-features">
+            <span>2-person room</span>
+            <span>En-suite bathroom</span>
+            <span>WiFi included</span>
+            <span>Separate desks</span>
+          </div>
+          <div class="room-actions">
+            <button class="btn btn-primary" data-action="book" data-room="Sharing Room — Maple Court">Book this room</button>
+            <button class="btn btn-ghost" data-action="visit" data-room="Sharing Room — Maple Court">Schedule visit</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Room 5: Bachelor A -->
+      <article class="room-card" data-category="bachelor">
+        <div class="slideshow" data-room="bachelor-a">
+          <span class="category-flag bachelor">Bachelor</span>
+          <div class="slide-track">
+            <img src="images/rooms/bachelor-a-1.jpg" alt="Bachelor Flat A — bedroom view">
+            <img src="images/rooms/bachelor-a-2.jpg" alt="Bachelor Flat A — study and window area">
+          </div>
+          <div class="slideshow-tap left" aria-label="Previous photo"></div>
+          <div class="slideshow-tap right" aria-label="Next photo"></div>
+          <div class="slide-progress">
+            <div class="bar done"><i></i></div>
+            <div class="bar"><i></i></div>
+          </div>
+        </div>
+        <div class="room-body">
+          <div class="room-body-top">
+            <h3>Bachelor Flat — Cedar Lofts</h3>
+            <div class="room-price">R4,500<span class="per">/ month</span></div>
+          </div>
+          <div class="room-meta">
+            <span>📍 1.2 km from campus</span>
+            <span>🛏️ 1 person</span>
+          </div>
+          <p class="desc">Self-contained bachelor flat with its own kitchenette and bathroom — fully private, no shared facilities at all.</p>
+          <div class="room-features">
+            <span>Self-contained</span>
+            <span>Private bathroom</span>
+            <span>Own kitchenette</span>
+            <span>WiFi included</span>
+          </div>
+          <div class="room-actions">
+            <button class="btn btn-primary" data-action="book" data-room="Bachelor Flat — Cedar Lofts">Book this room</button>
+            <button class="btn btn-ghost" data-action="visit" data-room="Bachelor Flat — Cedar Lofts">Schedule visit</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Room 6: Bachelor B -->
+      <article class="room-card" data-category="bachelor">
+        <div class="slideshow" data-room="bachelor-b">
+          <span class="category-flag bachelor">Bachelor</span>
+          <div class="slide-track">
+            <img src="images/rooms/bachelor-b-1.jpg" alt="Bachelor Flat B — bedroom view">
+            <img src="images/rooms/bachelor-b-2.jpg" alt="Bachelor Flat B — study and window area">
+          </div>
+          <div class="slideshow-tap left" aria-label="Previous photo"></div>
+          <div class="slideshow-tap right" aria-label="Next photo"></div>
+          <div class="slide-progress">
+            <div class="bar done"><i></i></div>
+            <div class="bar"><i></i></div>
+          </div>
+        </div>
+        <div class="room-body">
+          <div class="room-body-top">
+            <h3>Bachelor Flat — Cedar Lofts Deluxe</h3>
+            <div class="room-price">R5,100<span class="per">/ month</span></div>
+          </div>
+          <div class="room-meta">
+            <span>📍 1.2 km from campus</span>
+            <span>🛏️ 1 person</span>
+          </div>
+          <p class="desc">Larger bachelor unit with a separate lounge area and a private parking bay. Best option for a student wanting extra space.</p>
+          <div class="room-features">
+            <span>Self-contained</span>
+            <span>Private parking</span>
+            <span>Separate lounge</span>
+            <span>WiFi included</span>
+          </div>
+          <div class="room-actions">
+            <button class="btn btn-primary" data-action="book" data-room="Bachelor Flat — Cedar Lofts Deluxe">Book this room</button>
+            <button class="btn btn-ghost" data-action="visit" data-room="Bachelor Flat — Cedar Lofts Deluxe">Schedule visit</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ LANDLORD SECTION ============ -->
+  <section class="landlord-section" id="landlord">
+    <div class="landlord-inner">
+      <div class="landlord-card">
+        <p class="eyebrow">Managed by</p>
+        <h2>Ronnie Seema</h2>
+        <p>Independent landlord &amp; property manager, renting student rooms near campus for the past 7 years.</p>
+        <p>Available for calls and WhatsApp messages daily, 8am–7pm.</p>
+      </div>
+      <div class="landlord-card">
+        <p class="eyebrow">Contact &amp; details</p>
+        <div class="landlord-detail-grid">
+          <div class="detail">
+            <span class="label">Phone</span>
+            <span class="value">081 895 3879</span>
+          </div>
+          <div class="detail">
+            <span class="label">Email</span>
+            <span class="value">ronnieseema.rooms@gmail.com</span>
+          </div>
+          <div class="detail full">
+            <span class="label">Address</span>
+            <span class="value">14 Biccard Street, near North Campus Gate, Polokwane</span>
+          </div>
+          <div class="detail">
+            <span class="label">Office hours</span>
+            <span class="value">Mon–Sat, 8am–7pm</span>
+          </div>
+          <div class="detail">
+            <span class="label">Response time</span>
+            <span class="value">Usually within a few hours</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p class="footer-brand">Riverside</p>
+  <p>Room listings near campus · Updated regularly · developed by Ronnie Seema</p>
+  <div class="footer-links">
+    <a href="index.html">Rooms</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="#landlord">Landlord</a>
+  </div>
+</footer>
+
+<!-- ============ MODAL ============ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <div class="modal-icon" id="modalIcon">✓</div>
+    <h3 id="modalTitle">Request received</h3>
+    <p id="modalText">We've noted your request for <span class="modal-room-name" id="modalRoomName"></span>. This is a demo site, so nothing was actually sent — the landlord would normally be notified here.</p>
+    <button class="btn btn-primary" id="modalClose">Got it</button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
